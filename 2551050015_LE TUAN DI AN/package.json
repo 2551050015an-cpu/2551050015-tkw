@@ -1,0 +1,26 @@
+{
+  "name": "tkw_2551050015_an",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/2551050015an-cpu/tkw_2551050015_AN/issues",
+  "bugs": {
+    "url": "https://github.com/2551050015an-cpu/tkw_2551050015_AN/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2551050015an-cpu/tkw_2551050015_AN/issues"
+  },
+  "license": "ISC",
+  "author": "LeTuanDiAn",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build":"tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./public/output.css --watch",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  }
+}
